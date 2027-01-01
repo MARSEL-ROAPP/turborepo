@@ -42,7 +42,7 @@ catalog:
   ora: "4.1.1"
   picocolors: "1.0.1"
   semver: "7.7.3"
-  tar: "7.5.18"
+  tar: "8.2.2"
   typescript: "npm:@typescript/typescript6@^6.0.2"
   typescript-7: "npm:typescript@7.1.2"
   tsdown: "0.12.0"

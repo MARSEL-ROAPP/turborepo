@@ -43,7 +43,7 @@
     "fs-extra": "catalog:",
     "handlebars": "4.7.10",
     "jest": "catalog:",
-    "minimatch": "9.0.7",
+    "minimatch": "11.0.25",
     "node-plop": "0.32.3",
     "picocolors": "catalog:",
     "proxy-agent": "8.0.2",
